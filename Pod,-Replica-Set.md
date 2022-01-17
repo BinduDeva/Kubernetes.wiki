@@ -7,7 +7,7 @@ _**?? If a Pod is having a label called 'xy' and if a replica set is created wit
 
 **ReplicaSet will acquire the Pods and will only create new ones according to its spec until the number of its new Pods and the original matches its desired count. A replicaSet can own a non-homogenous set of Pods**
 
-**2. Suppose you create the Pods after the frontend ReplicaSet has been deployed and has set up its initial Pod replicas to fulfill its replica count requirement. **
+**2. Suppose you create the Pods after the frontend ReplicaSet has been deployed and has set up its initial Pod replicas to fulfill its replica count requirement.**
 **The new Pods will be acquired by the ReplicaSet, and then immediately terminated as the ReplicaSet would be over its desired count. When you try to getch the pods, the output shows that the new Pods are either already terminated, or in the process of being terminated.**
 
-![](pods_1.png)
+
