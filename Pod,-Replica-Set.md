@@ -9,6 +9,6 @@ _**?? If a Pod is having a label called 'xy' and if a replica set is created wit
 
 **2. Suppose you create the Pods after the frontend ReplicaSet has been deployed and has set up its initial Pod replicas to fulfill its replica count requirement.**
 **The new Pods will be acquired by the ReplicaSet, and then immediately terminated as the ReplicaSet would be over its desired count. When you try to getch the pods, the output shows that the new Pods are either already terminated, or in the process of being terminated.**
-
+![](https://github.com/BinduDeva/Kubernetes/blob/cfa30a98f073903215234acbe133a6f1ccce246a/pods_1.png)
 
 
