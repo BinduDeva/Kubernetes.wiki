@@ -11,3 +11,4 @@ _**?? If a Pod is having a label called 'xy' and if a replica set is created wit
 **The new Pods will be acquired by the ReplicaSet, and then immediately terminated as the ReplicaSet would be over its desired count. When you try to getch the pods, the output shows that the new Pods are either already terminated, or in the process of being terminated.**
 
 
+
