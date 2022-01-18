@@ -11,4 +11,7 @@ _**?? If a Pod is having a label called 'xy' and if a replica set is created wit
 **The new Pods will be acquired by the ReplicaSet, and then immediately terminated as the ReplicaSet would be over its desired count. When you try to getch the pods, the output shows that the new Pods are either already terminated, or in the process of being terminated.**
 ![](https://github.com/BinduDeva/Kubernetes/blob/cfa30a98f073903215234acbe133a6f1ccce246a/pods_1.png)
 
+**Control Loop:** - Observe-> Check DIfferences->Take Action
+Replica Set always Observes and checks if there is any difference in the number of replicas. If yes, it will take action to generate the replicas till it reaches the desired count. If not, it will continue observing.
+
 
